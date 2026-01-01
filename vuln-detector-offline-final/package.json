@@ -1,0 +1,41 @@
+{
+  "name": "GraphDetect",
+  "displayName": "GraphDetect",
+  "description": "A VS Code extension to detect and suggest fixes for code vulnerabilities.",
+  "version": "2.1.3",
+  "publisher": "codevuldetect2",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onCommand:vuln-detector.start"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "vuln-detector.start",
+        "title": "Start Vulnerability Detector"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "package": "vsce package",
+    "lint": "eslint src --ext .ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.4.2",
+    "typescript": "^5.1.6",
+    "vscode": "^1.157.0"
+  },
+  "files": [
+    "out/**/*",
+    "rules.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
